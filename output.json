@@ -1,115 +1,446 @@
 {
   "results": [
     {
-      "graph_id": 1,
+      "graph_id": 3,
       "input_stats": {
-        "vertices": 5,
-        "edges": 7
+        "vertices": 6,
+        "edges": 9
       },
       "prim": {
         "mst_edges": [
           {
             "from": "A",
             "to": "C",
-            "weight": 3
+            "weight": 1
           },
           {
             "from": "C",
-            "to": "B",
-            "weight": 2
-          },
-          {
-            "from": "B",
             "to": "D",
-            "weight": 5
-          },
-          {
-            "from": "D",
-            "to": "E",
-            "weight": 6
-          }
-        ],
-        "total_cost": 16,
-        "operations_count": 37,
-        "execution_time_ms": 0.978
-      },
-      "kruskal": {
-        "mst_edges": [
-          {
-            "from": "B",
-            "to": "C",
             "weight": 2
           },
           {
             "from": "A",
-            "to": "C",
+            "to": "B",
             "weight": 3
-          },
-          {
-            "from": "B",
-            "to": "D",
-            "weight": 5
           },
           {
             "from": "D",
             "to": "E",
-            "weight": 6
+            "weight": 4
+          },
+          {
+            "from": "E",
+            "to": "F",
+            "weight": 3
           }
         ],
-        "total_cost": 16,
-        "operations_count": 42,
-        "execution_time_ms": 0.663
+        "total_cost": 13,
+        "operations_count": 52,
+        "execution_time_ms": 1.142
+      },
+      "kruskal": {
+        "mst_edges": [
+          {
+            "from": "A",
+            "to": "C",
+            "weight": 1
+          },
+          {
+            "from": "C",
+            "to": "D",
+            "weight": 2
+          },
+          {
+            "from": "A",
+            "to": "B",
+            "weight": 3
+          },
+          {
+            "from": "E",
+            "to": "F",
+            "weight": 3
+          },
+          {
+            "from": "D",
+            "to": "E",
+            "weight": 4
+          }
+        ],
+        "total_cost": 13,
+        "operations_count": 52,
+        "execution_time_ms": 1.508
       }
     },
     {
-      "graph_id": 2,
+      "graph_id": 4,
       "input_stats": {
-        "vertices": 4,
-        "edges": 5
+        "vertices": 11,
+        "edges": 14
+      },
+      "prim": {
+        "mst_edges": [
+          {
+            "from": "A",
+            "to": "C",
+            "weight": 3
+          },
+          {
+            "from": "A",
+            "to": "B",
+            "weight": 4
+          },
+          {
+            "from": "B",
+            "to": "E",
+            "weight": 2
+          },
+          {
+            "from": "E",
+            "to": "F",
+            "weight": 4
+          },
+          {
+            "from": "F",
+            "to": "G",
+            "weight": 3
+          },
+          {
+            "from": "G",
+            "to": "H",
+            "weight": 2
+          },
+          {
+            "from": "H",
+            "to": "I",
+            "weight": 1
+          },
+          {
+            "from": "I",
+            "to": "J",
+            "weight": 5
+          },
+          {
+            "from": "J",
+            "to": "K",
+            "weight": 6
+          },
+          {
+            "from": "G",
+            "to": "D",
+            "weight": 7
+          }
+        ],
+        "total_cost": 37,
+        "operations_count": 99,
+        "execution_time_ms": 0.045
+      },
+      "kruskal": {
+        "mst_edges": [
+          {
+            "from": "H",
+            "to": "I",
+            "weight": 1
+          },
+          {
+            "from": "B",
+            "to": "E",
+            "weight": 2
+          },
+          {
+            "from": "G",
+            "to": "H",
+            "weight": 2
+          },
+          {
+            "from": "A",
+            "to": "C",
+            "weight": 3
+          },
+          {
+            "from": "F",
+            "to": "G",
+            "weight": 3
+          },
+          {
+            "from": "A",
+            "to": "B",
+            "weight": 4
+          },
+          {
+            "from": "E",
+            "to": "F",
+            "weight": 4
+          },
+          {
+            "from": "I",
+            "to": "J",
+            "weight": 5
+          },
+          {
+            "from": "J",
+            "to": "K",
+            "weight": 6
+          },
+          {
+            "from": "D",
+            "to": "G",
+            "weight": 7
+          }
+        ],
+        "total_cost": 37,
+        "operations_count": 123,
+        "execution_time_ms": 0.054
+      }
+    },
+    {
+      "graph_id": 5,
+      "input_stats": {
+        "vertices": 24,
+        "edges": 29
       },
       "prim": {
         "mst_edges": [
           {
             "from": "A",
             "to": "B",
-            "weight": 1
+            "weight": 3
           },
           {
             "from": "B",
-            "to": "C",
+            "to": "D",
+            "weight": 5
+          },
+          {
+            "from": "D",
+            "to": "F",
+            "weight": 6
+          },
+          {
+            "from": "F",
+            "to": "H",
+            "weight": 3
+          },
+          {
+            "from": "H",
+            "to": "J",
             "weight": 2
           },
           {
-            "from": "C",
-            "to": "D",
+            "from": "J",
+            "to": "L",
+            "weight": 4
+          },
+          {
+            "from": "L",
+            "to": "R",
+            "weight": 6
+          },
+          {
+            "from": "R",
+            "to": "P",
+            "weight": 5
+          },
+          {
+            "from": "P",
+            "to": "V",
+            "weight": 4
+          },
+          {
+            "from": "V",
+            "to": "X",
             "weight": 3
+          },
+          {
+            "from": "V",
+            "to": "T",
+            "weight": 7
+          },
+          {
+            "from": "L",
+            "to": "N",
+            "weight": 7
+          },
+          {
+            "from": "A",
+            "to": "C",
+            "weight": 8
+          },
+          {
+            "from": "C",
+            "to": "E",
+            "weight": 4
+          },
+          {
+            "from": "E",
+            "to": "K",
+            "weight": 5
+          },
+          {
+            "from": "K",
+            "to": "I",
+            "weight": 5
+          },
+          {
+            "from": "K",
+            "to": "M",
+            "weight": 6
+          },
+          {
+            "from": "M",
+            "to": "O",
+            "weight": 3
+          },
+          {
+            "from": "O",
+            "to": "Q",
+            "weight": 2
+          },
+          {
+            "from": "Q",
+            "to": "S",
+            "weight": 3
+          },
+          {
+            "from": "M",
+            "to": "G",
+            "weight": 4
+          },
+          {
+            "from": "S",
+            "to": "U",
+            "weight": 4
+          },
+          {
+            "from": "U",
+            "to": "W",
+            "weight": 6
           }
         ],
-        "total_cost": 6,
-        "operations_count": 22,
-        "execution_time_ms": 0.021
+        "total_cost": 105,
+        "operations_count": 199,
+        "execution_time_ms": 0.034
       },
       "kruskal": {
         "mst_edges": [
           {
-            "from": "A",
-            "to": "B",
-            "weight": 1
-          },
-          {
-            "from": "B",
-            "to": "C",
+            "from": "H",
+            "to": "J",
             "weight": 2
           },
           {
-            "from": "C",
-            "to": "D",
+            "from": "O",
+            "to": "Q",
+            "weight": 2
+          },
+          {
+            "from": "A",
+            "to": "B",
             "weight": 3
+          },
+          {
+            "from": "F",
+            "to": "H",
+            "weight": 3
+          },
+          {
+            "from": "M",
+            "to": "O",
+            "weight": 3
+          },
+          {
+            "from": "Q",
+            "to": "S",
+            "weight": 3
+          },
+          {
+            "from": "V",
+            "to": "X",
+            "weight": 3
+          },
+          {
+            "from": "C",
+            "to": "E",
+            "weight": 4
+          },
+          {
+            "from": "G",
+            "to": "M",
+            "weight": 4
+          },
+          {
+            "from": "J",
+            "to": "L",
+            "weight": 4
+          },
+          {
+            "from": "P",
+            "to": "V",
+            "weight": 4
+          },
+          {
+            "from": "S",
+            "to": "U",
+            "weight": 4
+          },
+          {
+            "from": "B",
+            "to": "D",
+            "weight": 5
+          },
+          {
+            "from": "E",
+            "to": "K",
+            "weight": 5
+          },
+          {
+            "from": "I",
+            "to": "K",
+            "weight": 5
+          },
+          {
+            "from": "P",
+            "to": "R",
+            "weight": 5
+          },
+          {
+            "from": "D",
+            "to": "F",
+            "weight": 6
+          },
+          {
+            "from": "K",
+            "to": "M",
+            "weight": 6
+          },
+          {
+            "from": "L",
+            "to": "R",
+            "weight": 6
+          },
+          {
+            "from": "U",
+            "to": "W",
+            "weight": 6
+          },
+          {
+            "from": "L",
+            "to": "N",
+            "weight": 7
+          },
+          {
+            "from": "T",
+            "to": "V",
+            "weight": 7
+          },
+          {
+            "from": "A",
+            "to": "C",
+            "weight": 8
           }
         ],
-        "total_cost": 6,
-        "operations_count": 28,
-        "execution_time_ms": 0.027
+        "total_cost": 105,
+        "operations_count": 280,
+        "execution_time_ms": 0.127
       }
     }
   ]
